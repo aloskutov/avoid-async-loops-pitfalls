@@ -17,8 +17,4 @@ async function retry(asyncFn, maxRetries = 3, delayMs = 1000) {
   }
 }
 
-// Использование в последовательном цикле
-for (const item of criticalItems) {
-  const result = await retry(() => processCriticalItem(item));
-  console.log('Обработано:', result);
-}
+export default retry;
